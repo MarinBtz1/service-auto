@@ -8,3 +8,7 @@ Modificare realizata direct pe GitHub.
 
 ## Autor
 Botezatu Marian, grupa AAW-231
+
+## Versiunea 2.0 (Lab 3)
+- Pagina de recenzii cu nota medie calculată automat
+- Link „Recenzii” în meniul tuturor paginilor
