@@ -2,3 +2,7 @@
 logs/
 .env
 *.tmp
+config.local.json
+*.log
+build/
+node_modules/
