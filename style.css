@@ -20,3 +20,8 @@ a:focus,input:focus,select:focus,button:focus{outline:3px solid #f5a623;outline-
 footer{text-align:center;padding:15px;color:#555;font-size:.9rem}.recenzie{border:1px solid #e1e5ea;border-radius:6px;padding:10px 14px;margin:10px 0}
 .recenzie h3{margin:0;font-size:1rem}
 .stele{color:#b7791f;margin:4px 0}
+.preturi{width:100%;border-collapse:collapse}
+.preturi caption{text-align:left;font-weight:bold;margin-bottom:6px}
+.preturi th,.preturi td{padding:8px;border-bottom:1px solid #e1e5ea;text-align:left}
+.preturi th{background:#1e3a5f;color:#fff}
+.preturi td:last-child,.preturi th:last-child{text-align:right}
