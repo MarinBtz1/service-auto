@@ -7,10 +7,12 @@ if (form) {
     e.preventDefault();
     const mesaj = document.getElementById("mesaj");
     if (campData.value < azi) {
+      mesaj.style.color = "#b42318";
       mesaj.textContent = "Data programării nu poate fi în trecut.";
       return;
     }
     const nume = document.getElementById("nume").value;
+    mesaj.style.color = "";
     mesaj.textContent = "Mulțumim, " + nume + "! Programarea pentru " + campData.value + " a fost înregistrată.";
     form.reset();
   });
